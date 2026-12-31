@@ -1,0 +1,15 @@
+{
+  "appId": "in.rajasthantrucksim.game",
+  "appName": "Rajasthan Truck Simulator",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https",
+    "cleartext": false
+  },
+  "android": {
+    "backgroundColor": "#120d0a",
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  }
+}

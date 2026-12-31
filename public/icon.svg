@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e120b"/>
+      <stop offset="55%" stop-color="#7c2d12"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#sky)"/>
+  <!-- Sun disc -->
+  <circle cx="256" cy="210" r="108" fill="#fbbf24" opacity="0.28"/>
+  <!-- Road perspective -->
+  <polygon points="184,344 328,344 430,512 82,512" fill="#292524"/>
+  <line x1="256" y1="354" x2="256" y2="504" stroke="#facc15" stroke-width="10" stroke-dasharray="28,22"/>
+  <!-- Royal Truck Crown (Taj) -->
+  <path d="M164 148 Q256 92 348 148 Z" fill="#991b1b" stroke="#fde047" stroke-width="8"/>
+  <circle cx="256" cy="126" r="12" fill="#fde047"/>
+  <circle cx="204" cy="138" r="7" fill="#22c55e"/>
+  <circle cx="308" cy="138" r="7" fill="#38bdf8"/>
+  <!-- Cab body -->
+  <rect x="148" y="148" width="216" height="196" rx="22" fill="#ea580c" stroke="#fde047" stroke-width="8"/>
+  <!-- Sun visor banner -->
+  <rect x="156" y="156" width="200" height="28" rx="6" fill="#7f1d1d"/>
+  <!-- Windshield -->
+  <rect x="168" y="190" width="176" height="68" rx="10" fill="#bae6fd" stroke="#7f1d1d" stroke-width="6"/>
+  <!-- Grille -->
+  <rect x="200" y="272" width="112" height="44" rx="6" fill="#1c1917" stroke="#fde047" stroke-width="4"/>
+  <line x1="208" y1="286" x2="304" y2="286" stroke="#e5e7eb" stroke-width="5"/>
+  <line x1="208" y1="302" x2="304" y2="302" stroke="#e5e7eb" stroke-width="5"/>
+  <!-- Headlights -->
+  <circle cx="176" cy="294" r="14" fill="#fef08a" stroke="#7f1d1d" stroke-width="4"/>
+  <circle cx="336" cy="294" r="14" fill="#fef08a" stroke="#7f1d1d" stroke-width="4"/>
+  <!-- Bumper -->
+  <rect x="134" y="324" width="244" height="30" rx="8" fill="#7f1d1d" stroke="url(#gold)" stroke-width="6"/>
+  <!-- Marigold garland -->
+  <circle cx="182" cy="328" r="8" fill="#f97316"/>
+  <circle cx="206" cy="336" r="8" fill="#fde047"/>
+  <circle cx="231" cy="341" r="8" fill="#f97316"/>
+  <circle cx="256" cy="343" r="8" fill="#fde047"/>
+  <circle cx="281" cy="341" r="8" fill="#f97316"/>
+  <circle cx="306" cy="336" r="8" fill="#fde047"/>
+  <circle cx="330" cy="328" r="8" fill="#f97316"/>
+  <!-- Wheels -->
+  <rect x="150" y="352" width="44" height="50" rx="10" fill="#111827"/>
+  <rect x="318" y="352" width="44" height="50" rx="10" fill="#111827"/>
+</svg>

@@ -1,0 +1,6 @@
+{
+  "name": "Rajasthan Truck Simulator",
+  "description": "Realistic 3D Indian truck driving simulator across all 41 official districts of Rajasthan with career cargo deliveries, famous landmarks, garage customization, and interactive highway navigation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
